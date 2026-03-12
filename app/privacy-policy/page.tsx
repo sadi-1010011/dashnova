@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
     return (
         <div className="max-w-4xl mx-auto px-4 py-16 text-gray-800 dark:text-gray-200">
             <h1 className="text-4xl font-bold mb-4 text-gray-900 dark:text-white">Privacy Policy</h1>
-            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: [Add Date]</p>
+            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: 15th March 2026</p>
 
             <p className="mb-8 text-lg">
                 DashNova respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and protect information when you use our website, purchase our products, or interact with our services.
@@ -128,8 +128,8 @@ export default function PrivacyPolicy() {
                 <h2 className="text-2xl font-semibold mb-4 text-gray-900 dark:text-white">11. Contact Information</h2>
                 <p className="mb-2">If you have questions regarding this Privacy Policy, contact:</p>
                 <ul className="list-none mb-4 space-y-1">
-                    <li><strong>Email:</strong> [your email]</li>
-                    <li><strong>Phone:</strong> [your phone number]</li>
+                    <li><strong>Email:</strong> {process.env.NEXT_PUBLIC_SHOP_EMAIL_ID}</li>
+                    <li><strong>Phone:</strong> {process.env.NEXT_PUBLIC_SHOP_WHATSAPP_NUMBER}</li>
                 </ul>
             </section>
         </div>

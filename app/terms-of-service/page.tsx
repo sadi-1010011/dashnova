@@ -3,7 +3,7 @@ export default function TermsOfService() {
     return (
         <div className="max-w-4xl mx-auto px-4 py-16 text-gray-800 dark:text-gray-200">
             <h1 className="text-4xl font-bold mb-4 text-gray-900 dark:text-white">Terms of Service</h1>
-            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: [Add Date]</p>
+            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: 15th March 2026</p>
 
             <p className="mb-8 text-lg">
                 Welcome to DashNova. These Terms of Service govern your use of our website, products, and services. By purchasing or using DashNova products, you agree to the following terms.
@@ -14,8 +14,8 @@ export default function TermsOfService() {
                 <p className="mb-2">DashNova is a brand that provides automobile care products including dashboard polishing solutions designed to improve vehicle interior appearance.</p>
                 <p className="mb-2">For business inquiries:</p>
                 <ul className="list-none mb-4 space-y-1">
-                    <li><strong>Email:</strong> [your email]</li>
-                    <li><strong>Phone:</strong> [your phone number]</li>
+                    <li><strong>Email:</strong> {process.env.NEXT_PUBLIC_SHOP_EMAIL_ID}</li>
+                    <li><strong>Phone:</strong> {process.env.NEXT_PUBLIC_SHOP_WHATSAPP_NUMBER}</li>
                 </ul>
             </section>
 
@@ -126,8 +126,8 @@ export default function TermsOfService() {
                 <h2 className="text-2xl font-semibold mb-4 text-gray-900 dark:text-white">12. Contact Information</h2>
                 <p className="mb-2">For any questions regarding these Terms:</p>
                 <ul className="list-none mb-4 space-y-1">
-                    <li><strong>Email:</strong> [Add Email]</li>
-                    <li><strong>Phone:</strong> [Add Phone]</li>
+                    <li><strong>Email:</strong> {process.env.NEXT_PUBLIC_SHOP_EMAIL_ID}</li>
+                    <li><strong>Phone:</strong> {process.env.NEXT_PUBLIC_SHOP_WHATSAPP_NUMBER}</li>
                 </ul>
             </section>
         </div>

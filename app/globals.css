@@ -70,3 +70,29 @@ body {
 .hover-scale:hover {
   transform: scale(1.05);
 }
+
+/* Animation */
+
+/* The custom class to trigger the animation */
+.animate-in {
+    /* Apply the animation to elements with this class */
+    animation-name: fadeInSlideUp;
+    animation-duration: 0.56s; /* How long the animation takes to complete */
+    animation-fill-mode: forwards; /* Ensures the element stays in its final state after animation */
+    /* Other optional properties: */
+    /* animation-timing-function: ease-out; */
+    /* animation-delay: 0.2s; */
+}
+
+@keyframes fadeInSlideUp {
+    /* At the start (0%), the card is invisible and lower down */
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    /* At the end (100%), the card is fully visible and in its final position */
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

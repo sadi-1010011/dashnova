@@ -2,7 +2,7 @@ export default function ShippingPolicy() {
     return (
         <div className="max-w-4xl mx-auto px-4 py-16 text-gray-800 dark:text-gray-200">
             <h1 className="text-4xl font-bold mb-4 text-gray-900 dark:text-white">Shipping Policy</h1>
-            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: [Add Date]</p>
+            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: 15th March 2026</p>
 
             <p className="mb-8 text-lg">
                 Thank you for shopping with DashNova. This Shipping Policy explains how we process and deliver orders to ensure your automobile care products reach you safely and efficiently.
@@ -76,8 +76,8 @@ export default function ShippingPolicy() {
                 <h2 className="text-2xl font-semibold mb-4 text-gray-900 dark:text-white">8. Contact Information</h2>
                 <p className="mb-2">For shipping-related questions or support, please reach out to us:</p>
                 <ul className="list-none mb-4 space-y-1">
-                    <li><strong>Email:</strong> [your email]</li>
-                    <li><strong>Phone:</strong> [your phone number]</li>
+                    <li><strong>Email:</strong> {process.env.NEXT_PUBLIC_SHOP_EMAIL_ID}</li>
+                    <li><strong>Phone:</strong> {process.env.NEXT_PUBLIC_SHOP_WHATSAPP_NUMBER}</li>
                 </ul>
             </section>
         </div>

@@ -48,15 +48,29 @@ export default function Footer() {
                         Contact
                     </h3>
                     <ul className="text-gray-500 text-sm space-y-3">
-                        <li>help.dashnova@gmail.com</li>
-                        <li>+91 6238998062</li>
+                        <li>{process.env.NEXT_PUBLIC_SHOP_EMAIL_ID}</li>
+                        <li>{process.env.NEXT_PUBLIC_SHOP_WHATSAPP_NUMBER}</li>
                     </ul>
                 </div>
             </div>
             <div className="max-w-7xl mx-auto pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center gap-4">
                 <p className="text-[10px] text-gray-600">
-                    © 2026, DashNova · Privacy policy · Refund policy · Terms
-                    of service · Shipping policy
+                    © 2026, DashNova ·{' '}
+                    <a href="/privacy-policy" className="hover:opacity-80 transition-colors">
+                        Privacy policy
+                    </a>{' '}
+                    ·{' '}
+                    <a href="/refund-policy" className="hover:opacity-80 transition-colors">
+                        Refund policy
+                    </a>{' '}
+                    ·{' '}
+                    <a href="/terms-of-service" className="hover:opacity-80 transition-colors">
+                        Terms of service
+                    </a>{' '}
+                    ·{' '}
+                    <a href="/shipping-policy" className="hover:opacity-80 transition-colors">
+                        Shipping policy
+                    </a>
                 </p>
             </div>
         </footer>

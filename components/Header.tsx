@@ -3,6 +3,7 @@
 import { useTheme } from "next-themes";
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
+import CartModal from "./CartModal";
 
 export default function Header() {
     const { theme, setTheme, resolvedTheme } = useTheme();
@@ -68,6 +69,7 @@ export default function Header() {
                     {/* Theme Toggle Button */}
                     <button
                         aria-label="Cart"
+                        onClick={() => document.getElementById("cart-modal")?.classList.toggle("hidden")}
                         className="text-gray-800 dark:text-gray-200 hover:text-orange-400 dark:hover:text-orange-400 transition-colors relative"
                     >
                         <svg
@@ -97,6 +99,7 @@ export default function Header() {
                     </button>
                 </div>
             </nav>
+            <CartModal />
         </header>
     );
 }

@@ -2,7 +2,7 @@ export default function RefundPolicy() {
     return (
         <div className="max-w-4xl mx-auto px-4 py-16 text-gray-800 dark:text-gray-200">
             <h1 className="text-4xl font-bold mb-4 text-gray-900 dark:text-white">Refund & Exchange Policy</h1>
-            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: [Add Date]</p>
+            <p className="mb-8 text-sm text-gray-500 dark:text-gray-400">Effective Date: 15th March 2026</p>
 
             <p className="mb-8 text-lg">
                 At DashNova, we stand behind the quality of our automobile care products. This policy outlines the conditions under which refunds and exchanges are processed to ensure a fair experience for our customers.
@@ -70,8 +70,8 @@ export default function RefundPolicy() {
                 <h2 className="text-2xl font-semibold mb-4 text-gray-900 dark:text-white">7. Contact for Support</h2>
                 <p className="mb-2">To initiate a return or exchange, please contact us immediately at:</p>
                 <ul className="list-none mb-4 space-y-1">
-                    <li><strong>Email:</strong> [your email]</li>
-                    <li><strong>Phone:</strong> [your phone number]</li>
+                    <li><strong>Email:</strong> {process.env.NEXT_PUBLIC_SHOP_EMAIL_ID}</li>
+                    <li><strong>Phone:</strong> {process.env.NEXT_PUBLIC_SHOP_WHATSAPP_NUMBER}</li>
                 </ul>
             </section>
         </div>
